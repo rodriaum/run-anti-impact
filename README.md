@@ -1,24 +1,23 @@
+> Open this page at [https://rodriaum.github.io/run-anti-impact/](https://rodriaum.github.io/run-anti-impact/)
 
-> Abrir esta página em [https://rodriaum.github.io/run-anti-impact/](https://rodriaum.github.io/run-anti-impact/)
+## Use as an Extension
 
-## Utilizar como Extensão
+This repository can be added as an **extension** in MakeCode.
 
-Este repositório pode ser adicionado como uma **extensão** no MakeCode.
+* Open [https://makecode.microbit.org/](https://makecode.microbit.org/).
+* Click **New Project**.
+* Click **Extensions** in the settings menu.
+* Search for **https://github.com/rodriaum/run-anti-impact** and import it.
 
-* abrir [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* clica em **Novo Projeto**
-* clica em **Extensões** sob o menu de definições
-* procurar um **https://github.com/rodriaum/run-anti-impact** e importar
+## Edit This Project
 
-## Editar este projeto
+To edit this repository in MakeCode:
 
-Para editar este repositório no MakeCode.
+* Open [https://makecode.microbit.org/](https://makecode.microbit.org/).
+* Click **Import**, then **Import URL**.
+* Paste **https://github.com/rodriaum/run-anti-impact** and click **Import**.
 
-* abrir [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* clica em **Importar** e, em seguida, em **Importar URL**
-* colar **https://github.com/rodriaum/run-anti-impact** e clicar em importar
-
-#### Metadados (usados para pesquisa, renderização)
+#### Metadata (used for search and rendering)
 
 * for PXT/microbit
 <script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
